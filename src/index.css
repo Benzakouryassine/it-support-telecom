@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  /* This configuration doesn't change. It just tells Tailwind the names. */
+  --font-opensans: "Open Sans", Helvetica, Arial, sans-serif;
+  --font-prompt: "Prompt", Helvetica, Arial, sans-serif;
+  --font-mulish: "Mulish", Helvetica, Arial, sans-serif;
+  --font-libertinus-keyboard: "Libertinus Keyboard", system-ui;
+
+}
+
+@layer base {
+  body {
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
