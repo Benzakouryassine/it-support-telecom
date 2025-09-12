@@ -1,30 +1,35 @@
-// early-preload.ts
 import heroBackground from "./assets/Fibre_Atkana_Telecom.webp";
+import logo from './assets/logo.webp';
 
-function preloadImage(url: string) {
+/**
+ * Preloads an image and optionally adds a class to the document when loaded.
+ * @param url The URL of the image to preload.
+ * @param classNameOnLoad Optional class to add to the <html> element on load.
+ */
+function preloadImage(url: string, classNameOnLoad?: string) {
   try {
-    // add <link rel="preload"> so the browser can prioritize it
     const link = document.createElement("link");
     link.rel = "preload";
     link.as = "image";
     link.href = url;
     document.head.appendChild(link);
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars
   } catch (e) {
-    // ignore (document might not be ready in some contexts)
+    // ignore
   }
 
-  // also create an Image object so we get onload event
+  // Use the Image object to know when the asset is decoded and ready
   const img = new Image();
   img.src = url;
-  img.onload = () => {
-    // optional: add a class to html/body to indicate the hero is ready
-    document.documentElement.classList.add("hero-bg-loaded");
-  };
+  if (classNameOnLoad) {
+    img.onload = () => {
+      document.documentElement.classList.add(classNameOnLoad);
+    };
+  }
 }
 
-// run ASAP
-preloadImage(heroBackground);
+// Run preloads ASAP
+preloadImage(heroBackground, "hero-bg-loaded");
+preloadImage(logo); // Preload the logo without adding a class
 
 // export nothing
 export {};
