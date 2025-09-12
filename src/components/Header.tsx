@@ -11,7 +11,7 @@ type HeaderProps = {
 
 export const Header = ({ size, children }: HeaderProps) => {
   // Determine the height class based on the 'size' prop
-  const heightClass = size === 'full' ? 'h-screen min-h-[605px]' : 'h-60'; // h-screen for full, h-80 (320px) for banner
+  const heightClass = size === 'full' ? 'h-screen min-h-[605px]' : 'h-80'; // h-screen for full, h-80 (320px) for banner
 
   return (
     <header

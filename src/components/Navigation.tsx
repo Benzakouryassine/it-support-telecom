@@ -8,6 +8,7 @@ import {
 } from "react-icons/fa"; // Placeholder for the logo
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom"; // Import Link
+import logo from '../assets/logo.webp';
 
 export const Navigation = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -42,10 +43,12 @@ export const Navigation = () => {
     <>
       {/* --- Main Navigation Bar --- */}
       <nav className="relative z-20 p-4 flex justify-between items-center text-white bg-transparent">
-        <Link to="/" className="flex items-center space-x-3">
-          <FaGlobe className="text-cyan-400 text-5xl" />
-          <span className="font-mulish text-xl font-bold">IT Support Telecom</span>
+        
+        <Link to="/" className="flex items-center">
+          <img src={logo} alt="IT Support Telecom logo" className="h-24 md:h-32 w-auto" />
         </Link>
+        
+
 
         {/* Desktop Links */}
         <ul className="hidden md:flex space-x-8 font-opensans">

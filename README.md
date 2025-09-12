@@ -1,69 +1,59 @@
-# React + TypeScript + Vite
+# IT Support Telecom - Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A professional, multi-page website for IT Support Telecom, a company specializing in fiber optic network services in Belgium.
 
-Currently, two official plugins are available:
+***
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+* **Multi-Page Navigation**: A complete, client-side routed website with Home, About Us, and Contact pages using React Router.
+* **Fully Responsive Design**: All sections are optimized for a seamless experience on desktop, tablet, and mobile devices.
+* **Performance Optimized**: Built with modern best practices, including font preloading for improved SEO.
+* **Semantic & Accessible**: Follows accessibility best practices with correct heading structures, ARIA labels, and high-contrast design elements.
 
-## Expanding the ESLint configuration
+***
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* **Framework**: React
+* **Build Tool**: Vite
+* **Language**: TypeScript
+* **Routing**: React Router
+* **Styling**: Tailwind CSS
+* **Icons**: React Icons
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+***
+## 🚀 Getting Started
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Prerequisites
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+You need to have [Node.js](https://nodejs.org/en/) (version 18 or higher) and [pnpm](https://pnpm.io/installation) installed.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Installation
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1.  **Clone the repository**
+    ```bash
+    git clone https://github.com/Benzakouryassine/it-support-telecom.git
+    ```
+2.  **Navigate to the project directory**
+    ```bash
+    cd it-support-telecom
+    ```
+3.  **Install dependencies**
+    ```bash
+    pnpm install
+    ```
+4.  **Run the development server**
+    ```bash
+    pnpm dev
+    ```
+    Your project will be running at `http://localhost:5173`.
+
+***
+## 📜 Available Scripts
+
+In the project directory, you can run:
+
+* **`pnpm dev`**: Runs the app in development mode.
+* **`pnpm build`**: Builds the app for production to the `dist` folder.
+* **`pnpm preview`**: Serves the production build locally to preview it before deployment.

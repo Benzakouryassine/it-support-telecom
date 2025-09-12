@@ -6,6 +6,8 @@ import {
   FaDraftingCompass,
   FaHandshake,
   FaStamp,
+  FaNetworkWired,
+  FaSatelliteDish
 } from "react-icons/fa";
 
 const services = [
@@ -58,6 +60,18 @@ const services = [
     description:
       "Le Pole Survey est une inspection des poteaux pour évaluer leur capacité à supporter des équipements de télécommunications tels que les antennes et les câbles.",
   },
+  {
+    icon: <FaNetworkWired />,
+    title: "Services de réseau fixe",
+    subtitle: "",
+    description: "Notre expertise couvre l'ensemble du cycle de vie des réseaux fixes. Nous gérons la construction, la maintenance et le déploiement de connexions domestiques performantes, tant en fibre optique qu'en technologies traditionnelles, tout en assurant une fiabilité maximale grâce à un support préventif et correctif 24/7."
+  },
+  {
+    icon: <FaSatelliteDish />,
+    title: "Services de réseau mobile",
+    subtitle: "",
+    description: "En tant que partenaire expérimenté des technologies 4G, 5G, radio et micro-ondes, nous offrons une gestion de projet de bout en bout. De la conception initiale et l'obtention des permis jusqu'à la maintenance, nous assurons un temps de fonctionnement et une performance réseau optimaux."
+  }
 ];
 
 export const ServicesSection = () => {
